@@ -11,7 +11,7 @@
 |Modify|수정
 |Chore|빌드 스크립트 수정 등의 기타 작업
 
-### [**Header] [ClassName] Subject**
+### [**Header] [IssueNumber] Subject**
 
 변경된 내용 요약
 
