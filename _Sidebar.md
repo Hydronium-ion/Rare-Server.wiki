@@ -1,0 +1,7 @@
+#### :house: [Home](https://github.com/Hydronium-ion/Rare-Server)
+#### ㄴ :ledger: [Branch 관리](https://github.com/Hydronium-ion/Rare-Server/wiki/Branch-%EA%B4%80%EB%A6%AC-%EA%B7%9C%EC%B9%99-&-Commit-%EC%BB%A8%EB%B2%A4%EC%85%98)
+#### ㄴ :ledger: [Issue 관리](https://github.com/Hydronium-ion/Rare-Server/wiki/Issue-%EA%B4%80%EB%A6%AC-%EC%BB%A8%EB%B2%A4%EC%85%98)
+#### ㄴ :ledger: [그라운드 룰](https://github.com/Hydronium-ion/Rare-Server/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)
+#### ㄴ :pencil2: [개발기](https://github.com/Hydronium-ion/Rare-Client/wiki/%EA%B0%9C%EB%B0%9C%EA%B8%B01)
+#### ㄴ :thinking: [주간회고](https://github.com/connect-foundation/2019-08/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0)
+#### ㄴ :thinking: [백로그](https://github.com/Hydronium-ion/Rare-Server/wiki/%EB%B0%B1%EB%A1%9C%EA%B7%B8)
