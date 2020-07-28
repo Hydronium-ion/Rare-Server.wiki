@@ -1,4 +1,6 @@
-Welcome to the Rare-Server wiki!
+### 개발 설계
+- [도메인 설계](https://github.com/Hydronium-ion/Rare-Server/wiki/%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%84%A4%EA%B3%84)
+- [메인페이지 엔티티](https://github.com/Hydronium-ion/Rare-Server/wiki/%EB%A9%94%EC%9D%B8-%ED%8E%98%EC%9D%B4%EC%A7%80-Entity-%EC%84%A4%EA%B3%84)
 
 
 ### 개발 위키
