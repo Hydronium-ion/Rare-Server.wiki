@@ -1,4 +1,4 @@
-* ### [Wiki](https://github.com/Hydronium-ion/Rare-Server)
+* ### [Wiki](https://github.com/Hydronium-ion/Rare-Server/wiki)
   * [API 문서](https://github.com/Hydronium-ion/Rare-Server/wiki/API-%EB%AC%B8%EC%84%9C)
   * [Branch 관리](https://github.com/Hydronium-ion/Rare-Server/wiki/Branch-%EA%B4%80%EB%A6%AC-%EA%B7%9C%EC%B9%99-&-Commit-%EC%BB%A8%EB%B2%A4%EC%85%98)
   * [Issue 관리](https://github.com/Hydronium-ion/Rare-Server/wiki/Issue-%EA%B4%80%EB%A6%AC-%EC%BB%A8%EB%B2%A4%EC%85%98)
