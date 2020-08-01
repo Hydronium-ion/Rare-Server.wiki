@@ -6,3 +6,5 @@
   * [Tech Blog](https://github.com/Hydronium-ion/Rare-Server/wiki/%EA%B0%9C%EB%B0%9C%EA%B8%B0)
   * [Daily 회고](https://docs.google.com/spreadsheets/d/10Zi_CuUdPFweGhJk-6nNcQreHiWY_BYPFqUhd-KQL2E/edit?ts=5f0419b6#gid=1804662357)
   * [백로그](https://docs.google.com/spreadsheets/d/10Zi_CuUdPFweGhJk-6nNcQreHiWY_BYPFqUhd-KQL2E/edit?ts=5f0419b6#gid=313158699)
+
+할 수 있다
